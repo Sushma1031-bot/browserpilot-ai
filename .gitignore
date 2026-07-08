@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.env
+backend/database/*.db
+backend/screenshots/*.png
+backend/reports_output/*.pdf
+backend/reports_output/*.csv
+backend/reports_output/*.json
+backend/logs/*.log
+!backend/screenshots/.gitkeep
+!backend/reports_output/.gitkeep
+!backend/logs/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
